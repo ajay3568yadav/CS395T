@@ -1,0 +1,20 @@
+[
+  {
+    "context_length": 256,
+    "batch_size": 16,
+    "flash_attention": false,
+    "allocated_mb": 1013.638671875,
+    "reserved_mb": 3344.0,
+    "max_allocated_mb": 3314.64697265625,
+    "max_reserved_mb": 3344.0
+  },
+  {
+    "context_length": 256,
+    "batch_size": 16,
+    "flash_attention": true,
+    "allocated_mb": 1013.638671875,
+    "reserved_mb": 3134.0,
+    "max_allocated_mb": 3090.90087890625,
+    "max_reserved_mb": 3134.0
+  }
+]

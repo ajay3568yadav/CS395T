@@ -1,0 +1,25 @@
+# 20M Parameter Transformer Model Configuration
+model:
+  name: "transformer_20M"
+  d_model: 128
+  n_heads: 8
+  n_layers: 12
+  d_ff: 512
+  vocab_size: 50257
+  max_seq_len: 256
+  dropout: 0.1
+  estimated_params: 15278080
+
+# Model optimizations
+optimizations:
+  use_sdp_attention: true
+  use_gradient_checkpointing: true
+  mixed_precision: true
+
+# Training specific settings
+training:
+  checkpoint_dir: "experiments/checkpoints/normal/20M"
+  model_save_dir: "experiments/models/normal/20M"
+  
+# Notes
+notes: "Medium model with optimization features enabled"

@@ -1,0 +1,25 @@
+# 30M Parameter Transformer Model Configuration
+model:
+  name: "transformer_30M"
+  d_model: 256
+  n_heads: 8
+  n_layers: 6
+  d_ff: 1024
+  vocab_size: 50257
+  max_seq_len: 256
+  dropout: 0.1
+  estimated_params: 30536192
+
+# Model optimizations
+optimizations:
+  use_sdp_attention: true
+  use_gradient_checkpointing: true
+  mixed_precision: true
+
+# Training specific settings
+training:
+  checkpoint_dir: "experiments/checkpoints/normal/30M"
+  model_save_dir: "experiments/models/normal/30M"
+  
+# Notes
+notes: "Largest model configuration with all optimizations enabled"

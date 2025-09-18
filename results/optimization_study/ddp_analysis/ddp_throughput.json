@@ -1,0 +1,74 @@
+[
+  {
+    "model_size": "1M",
+    "context_length": 256,
+    "batch_size": 8,
+    "ddp": false,
+    "num_gpus": 1,
+    "tokens_per_sec": 152169.17287718845,
+    "batches_per_sec": 74.30135394393967
+  },
+  {
+    "model_size": "1M",
+    "context_length": 256,
+    "batch_size": 8,
+    "ddp": true,
+    "num_gpus": 4,
+    "tokens_per_sec": 137997.01339416602,
+    "batches_per_sec": 67.38135419637013
+  },
+  {
+    "model_size": "10M",
+    "context_length": 256,
+    "batch_size": 8,
+    "ddp": false,
+    "num_gpus": 1,
+    "tokens_per_sec": 83978.34136135892,
+    "batches_per_sec": 41.005049492851036
+  },
+  {
+    "model_size": "10M",
+    "context_length": 256,
+    "batch_size": 8,
+    "ddp": true,
+    "num_gpus": 4,
+    "tokens_per_sec": 81965.76774312362,
+    "batches_per_sec": 40.02234753082208
+  },
+  {
+    "model_size": "20M",
+    "context_length": 256,
+    "batch_size": 8,
+    "ddp": false,
+    "num_gpus": 1,
+    "tokens_per_sec": 63143.4782324249,
+    "batches_per_sec": 30.831776480676222
+  },
+  {
+    "model_size": "20M",
+    "context_length": 256,
+    "batch_size": 8,
+    "ddp": true,
+    "num_gpus": 4,
+    "tokens_per_sec": 59965.057989933615,
+    "batches_per_sec": 29.279813471647273
+  },
+  {
+    "model_size": "30M",
+    "context_length": 256,
+    "batch_size": 8,
+    "ddp": false,
+    "num_gpus": 1,
+    "tokens_per_sec": 46279.980345674754,
+    "batches_per_sec": 22.5976466531615
+  },
+  {
+    "model_size": "30M",
+    "context_length": 256,
+    "batch_size": 8,
+    "ddp": true,
+    "num_gpus": 4,
+    "tokens_per_sec": 44762.48652034416,
+    "batches_per_sec": 21.856682871261796
+  }
+]

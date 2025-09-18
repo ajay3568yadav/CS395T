@@ -1,0 +1,25 @@
+# 1M Parameter Transformer Model Configuration
+model:
+  name: "transformer_1M"
+  d_model: 32
+  n_heads: 4
+  n_layers: 1
+  d_ff: 128
+  vocab_size: 50257
+  max_seq_len: 256
+  dropout: 0.1
+  estimated_params: 3237408
+
+# Model optimizations
+optimizations:
+  use_sdp_attention: false
+  use_gradient_checkpointing: false
+  mixed_precision: true
+
+# Training specific settings
+training:
+  checkpoint_dir: "experiments/checkpoints/normal/1M"
+  model_save_dir: "experiments/models/normal/1M"
+  
+# Notes
+notes: "Smallest model configuration for quick experimentation"

@@ -1,0 +1,47 @@
+# WikiText-103 Dataset Configuration
+dataset:
+  name: "wikitext"
+  config: "wikitext-103-raw-v1"
+  splits:
+    train: "train"
+    validation: "validation"
+    test: "test"
+
+# Tokenization
+tokenizer:
+  name: "gpt2"
+  vocab_size: 50257
+  special_tokens:
+    pad_token: "<|endoftext|>"
+    eos_token: "<|endoftext|>"
+
+# Preprocessing
+preprocessing:
+  min_length: 10  # Minimum text length to include
+  cache_dir: "data/cache_new"
+  
+# Data loading
+dataloader:
+  batch_size: 32
+  num_workers: 4
+  pin_memory: true
+  shuffle_train: true
+  drop_last: true
+
+# Sequence settings
+sequence:
+  max_length: 1024
+  default_length: 256
+  stride: 128
+
+# Statistics (approximate)
+stats:
+  train_tokens: 117920140
+  val_tokens: 247289
+  test_tokens: 283287
+  train_sequences_256: 460625
+  val_sequences_256: 965
+  test_sequences_256: 1106
+
+# Notes
+notes: "WikiText-103 raw dataset configuration with GPT-2 tokenization"

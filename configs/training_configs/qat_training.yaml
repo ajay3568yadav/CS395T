@@ -1,0 +1,63 @@
+# Quantization-Aware Training Configuration
+training:
+  # Training hyperparameters
+  num_epochs: 5
+  learning_rate: 1e-4
+  weight_decay: 0.01
+  grad_clip: 1.0
+  
+  # Data configuration  
+  seq_len: 256
+  batch_size: 32
+  num_workers: 4
+  
+  # QAT specific settings
+  mixed_precision: false  # Disabled for QAT compatibility
+  distributed: false      # Single GPU for stability
+  save_every: 1
+  
+  # Scheduler
+  scheduler:
+    type: "CosineAnnealingLR"
+    T_max: 5  # Should match num_epochs
+  
+  # Optimizer
+  optimizer:
+    type: "AdamW"
+    lr: 1e-4
+    weight_decay: 0.01
+
+# Quantization settings
+quantization:
+  enabled: true
+  qconfig: "float_qparams_weight_only_qconfig"
+  fake_quantize: true
+  
+  # QAT training directories
+  checkpoint_dir: "experiments/checkpoints/qat/30M"
+  model_save_dir: "experiments/models/qat/30M"
+
+# Data settings
+data:
+  dataset: "wikitext"
+  dataset_config: "wikitext-103-raw-v1"
+  cache_dir: "data/cache_new"
+  
+# Logging and checkpointing
+logging:
+  log_interval: 100
+  eval_interval: 1000
+  save_interval: 1000
+  
+# Resource settings
+resources:
+  device: "cuda"
+  precision: "fp32"  # Full precision for QAT
+  
+# Model optimizations (disabled for QAT)
+optimizations:
+  use_sdp_attention: false
+  use_gradient_checkpointing: false
+  
+# Notes
+notes: "Quantization-aware training configuration for INT8 deployment"

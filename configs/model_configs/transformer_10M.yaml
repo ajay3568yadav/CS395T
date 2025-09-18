@@ -1,0 +1,25 @@
+# 10M Parameter Transformer Model Configuration
+model:
+  name: "transformer_10M"
+  d_model: 128
+  n_heads: 4
+  n_layers: 2
+  d_ff: 512
+  vocab_size: 50257
+  max_seq_len: 256
+  dropout: 0.1
+  estimated_params: 13295360
+
+# Model optimizations
+optimizations:
+  use_sdp_attention: false
+  use_gradient_checkpointing: false
+  mixed_precision: true
+
+# Training specific settings
+training:
+  checkpoint_dir: "experiments/checkpoints/normal/10M"
+  model_save_dir: "experiments/models/normal/10M"
+  
+# Notes
+notes: "Medium-small model for balanced performance and speed"

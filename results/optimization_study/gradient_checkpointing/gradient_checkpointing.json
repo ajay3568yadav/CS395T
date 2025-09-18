@@ -1,0 +1,82 @@
+[
+  {
+    "context_length": 128,
+    "batch_size": 16,
+    "gradient_checkpointing": false,
+    "allocated_mb": 819.8046875,
+    "reserved_mb": 1878.0,
+    "max_allocated_mb": 1841.29638671875,
+    "max_reserved_mb": 1878.0,
+    "baseline_weights_loaded": false
+  },
+  {
+    "context_length": 128,
+    "batch_size": 16,
+    "gradient_checkpointing": true,
+    "allocated_mb": 808.9873046875,
+    "reserved_mb": 1778.0,
+    "max_allocated_mb": 1725.32958984375,
+    "max_reserved_mb": 1778.0,
+    "baseline_weights_loaded": false
+  },
+  {
+    "context_length": 256,
+    "batch_size": 16,
+    "gradient_checkpointing": false,
+    "allocated_mb": 1014.560546875,
+    "reserved_mb": 3356.0,
+    "max_allocated_mb": 3315.3466796875,
+    "max_reserved_mb": 3356.0,
+    "baseline_weights_loaded": true
+  },
+  {
+    "context_length": 256,
+    "batch_size": 16,
+    "gradient_checkpointing": true,
+    "allocated_mb": 1005.7724609375,
+    "reserved_mb": 3144.0,
+    "max_allocated_mb": 2916.55712890625,
+    "max_reserved_mb": 3144.0,
+    "baseline_weights_loaded": true
+  },
+  {
+    "context_length": 512,
+    "batch_size": 16,
+    "gradient_checkpointing": false,
+    "allocated_mb": 1408.490234375,
+    "reserved_mb": 6690.0,
+    "max_allocated_mb": 6535.4892578125,
+    "max_reserved_mb": 6690.0,
+    "baseline_weights_loaded": false
+  },
+  {
+    "context_length": 512,
+    "batch_size": 16,
+    "gradient_checkpointing": true,
+    "allocated_mb": 1400.4521484375,
+    "reserved_mb": 5916.0,
+    "max_allocated_mb": 5296.44970703125,
+    "max_reserved_mb": 5916.0,
+    "baseline_weights_loaded": false
+  },
+  {
+    "context_length": 1024,
+    "batch_size": 16,
+    "gradient_checkpointing": false,
+    "allocated_mb": 2194.146484375,
+    "reserved_mb": 15124.0,
+    "max_allocated_mb": 14321.6806640625,
+    "max_reserved_mb": 15124.0,
+    "baseline_weights_loaded": false
+  },
+  {
+    "context_length": 1024,
+    "batch_size": 16,
+    "gradient_checkpointing": true,
+    "allocated_mb": 2189.1083984375,
+    "reserved_mb": 11748.0,
+    "max_allocated_mb": 10058.14111328125,
+    "max_reserved_mb": 11748.0,
+    "baseline_weights_loaded": false
+  }
+]

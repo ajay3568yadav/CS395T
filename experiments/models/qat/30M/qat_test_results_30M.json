@@ -1,0 +1,6 @@
+{
+  "model_size": "30M",
+  "test_loss": 3.815150757594738,
+  "test_perplexity": 45.383597789280586,
+  "quantization_aware": true
+}

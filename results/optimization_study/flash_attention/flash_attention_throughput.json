@@ -1,0 +1,322 @@
+[
+  {
+    "model_size": "1M",
+    "context_length": 128,
+    "batch_size": 8,
+    "flash_attention": false,
+    "tokens_per_sec": 88743.85262829473,
+    "batches_per_sec": 86.66391858231907
+  },
+  {
+    "model_size": "1M",
+    "context_length": 128,
+    "batch_size": 8,
+    "flash_attention": true,
+    "tokens_per_sec": 88141.2177946058,
+    "batches_per_sec": 86.07540800254472
+  },
+  {
+    "model_size": "1M",
+    "context_length": 256,
+    "batch_size": 8,
+    "flash_attention": false,
+    "tokens_per_sec": 154096.26680563542,
+    "batches_per_sec": 75.24231777618917
+  },
+  {
+    "model_size": "1M",
+    "context_length": 256,
+    "batch_size": 8,
+    "flash_attention": true,
+    "tokens_per_sec": 162824.76759857227,
+    "batches_per_sec": 79.50428105399037
+  },
+  {
+    "model_size": "1M",
+    "context_length": 512,
+    "batch_size": 8,
+    "flash_attention": false,
+    "tokens_per_sec": 167909.32420869198,
+    "batches_per_sec": 40.99348735563769
+  },
+  {
+    "model_size": "1M",
+    "context_length": 512,
+    "batch_size": 8,
+    "flash_attention": true,
+    "tokens_per_sec": 210702.09445363597,
+    "batches_per_sec": 51.44094102871972
+  },
+  {
+    "model_size": "1M",
+    "context_length": 1024,
+    "batch_size": 8,
+    "flash_attention": false,
+    "tokens_per_sec": 206677.6043501275,
+    "batches_per_sec": 25.229199749771425
+  },
+  {
+    "model_size": "1M",
+    "context_length": 1024,
+    "batch_size": 8,
+    "flash_attention": true,
+    "tokens_per_sec": 255983.17447628654,
+    "batches_per_sec": 31.247946103062322
+  },
+  {
+    "model_size": "1M",
+    "context_length": 2048,
+    "batch_size": 8,
+    "flash_attention": false,
+    "tokens_per_sec": 171283.27904294987,
+    "batches_per_sec": 10.454301699398796
+  },
+  {
+    "model_size": "1M",
+    "context_length": 2048,
+    "batch_size": 8,
+    "flash_attention": true,
+    "tokens_per_sec": 257745.99462412475,
+    "batches_per_sec": 15.731567054695114
+  },
+  {
+    "model_size": "10M",
+    "context_length": 128,
+    "batch_size": 8,
+    "flash_attention": false,
+    "tokens_per_sec": 55232.10579954387,
+    "batches_per_sec": 53.93760331986706
+  },
+  {
+    "model_size": "10M",
+    "context_length": 128,
+    "batch_size": 8,
+    "flash_attention": true,
+    "tokens_per_sec": 71879.651226231,
+    "batches_per_sec": 70.19497190061621
+  },
+  {
+    "model_size": "10M",
+    "context_length": 256,
+    "batch_size": 8,
+    "flash_attention": false,
+    "tokens_per_sec": 82455.03423013866,
+    "batches_per_sec": 40.26124718268489
+  },
+  {
+    "model_size": "10M",
+    "context_length": 256,
+    "batch_size": 8,
+    "flash_attention": true,
+    "tokens_per_sec": 102136.13092548643,
+    "batches_per_sec": 49.87115767846017
+  },
+  {
+    "model_size": "10M",
+    "context_length": 512,
+    "batch_size": 8,
+    "flash_attention": false,
+    "tokens_per_sec": 106257.84413067835,
+    "batches_per_sec": 25.941856477216394
+  },
+  {
+    "model_size": "10M",
+    "context_length": 512,
+    "batch_size": 8,
+    "flash_attention": true,
+    "tokens_per_sec": 129382.8038099685,
+    "batches_per_sec": 31.587598586418093
+  },
+  {
+    "model_size": "10M",
+    "context_length": 1024,
+    "batch_size": 8,
+    "flash_attention": false,
+    "tokens_per_sec": 103513.15778842273,
+    "batches_per_sec": 12.635883519094572
+  },
+  {
+    "model_size": "10M",
+    "context_length": 1024,
+    "batch_size": 8,
+    "flash_attention": true,
+    "tokens_per_sec": 157748.83159151007,
+    "batches_per_sec": 19.256449168885506
+  },
+  {
+    "model_size": "10M",
+    "context_length": 2048,
+    "batch_size": 8,
+    "flash_attention": false,
+    "tokens_per_sec": 73994.9225400135,
+    "batches_per_sec": 4.516291658936371
+  },
+  {
+    "model_size": "10M",
+    "context_length": 2048,
+    "batch_size": 8,
+    "flash_attention": true,
+    "tokens_per_sec": 169634.55776499337,
+    "batches_per_sec": 10.353671738586021
+  },
+  {
+    "model_size": "20M",
+    "context_length": 128,
+    "batch_size": 8,
+    "flash_attention": false,
+    "tokens_per_sec": 38496.40843252546,
+    "batches_per_sec": 37.59414885988814
+  },
+  {
+    "model_size": "20M",
+    "context_length": 128,
+    "batch_size": 8,
+    "flash_attention": true,
+    "tokens_per_sec": 49369.9370542878,
+    "batches_per_sec": 48.21282915457793
+  },
+  {
+    "model_size": "20M",
+    "context_length": 256,
+    "batch_size": 8,
+    "flash_attention": false,
+    "tokens_per_sec": 63616.91654085751,
+    "batches_per_sec": 31.062947529715583
+  },
+  {
+    "model_size": "20M",
+    "context_length": 256,
+    "batch_size": 8,
+    "flash_attention": true,
+    "tokens_per_sec": 66485.58758730169,
+    "batches_per_sec": 32.463665814112154
+  },
+  {
+    "model_size": "20M",
+    "context_length": 512,
+    "batch_size": 8,
+    "flash_attention": false,
+    "tokens_per_sec": 70973.39297126712,
+    "batches_per_sec": 17.327488518375763
+  },
+  {
+    "model_size": "20M",
+    "context_length": 512,
+    "batch_size": 8,
+    "flash_attention": true,
+    "tokens_per_sec": 92643.9655801859,
+    "batches_per_sec": 22.618155659225074
+  },
+  {
+    "model_size": "20M",
+    "context_length": 1024,
+    "batch_size": 8,
+    "flash_attention": false,
+    "tokens_per_sec": 70388.09696259529,
+    "batches_per_sec": 8.592296992504307
+  },
+  {
+    "model_size": "20M",
+    "context_length": 1024,
+    "batch_size": 8,
+    "flash_attention": true,
+    "tokens_per_sec": 107472.40209998169,
+    "batches_per_sec": 13.11918970947042
+  },
+  {
+    "model_size": "20M",
+    "context_length": 2048,
+    "batch_size": 8,
+    "flash_attention": false,
+    "tokens_per_sec": 50243.70373200161,
+    "batches_per_sec": 3.0666323078614264
+  },
+  {
+    "model_size": "20M",
+    "context_length": 2048,
+    "batch_size": 8,
+    "flash_attention": true,
+    "tokens_per_sec": 114382.72470813,
+    "batches_per_sec": 6.98136747486145
+  },
+  {
+    "model_size": "30M",
+    "context_length": 128,
+    "batch_size": 8,
+    "flash_attention": false,
+    "tokens_per_sec": 31675.038154146143,
+    "batches_per_sec": 30.932654447408343
+  },
+  {
+    "model_size": "30M",
+    "context_length": 128,
+    "batch_size": 8,
+    "flash_attention": true,
+    "tokens_per_sec": 35724.11371916225,
+    "batches_per_sec": 34.88682980386938
+  },
+  {
+    "model_size": "30M",
+    "context_length": 256,
+    "batch_size": 8,
+    "flash_attention": false,
+    "tokens_per_sec": 45651.12386588778,
+    "batches_per_sec": 22.290587825140516
+  },
+  {
+    "model_size": "30M",
+    "context_length": 256,
+    "batch_size": 8,
+    "flash_attention": true,
+    "tokens_per_sec": 53003.413421134144,
+    "batches_per_sec": 25.880572959538156
+  },
+  {
+    "model_size": "30M",
+    "context_length": 512,
+    "batch_size": 8,
+    "flash_attention": false,
+    "tokens_per_sec": 56593.7926019359,
+    "batches_per_sec": 13.816843896957007
+  },
+  {
+    "model_size": "30M",
+    "context_length": 512,
+    "batch_size": 8,
+    "flash_attention": true,
+    "tokens_per_sec": 71128.85281908189,
+    "batches_per_sec": 17.365442582783665
+  },
+  {
+    "model_size": "30M",
+    "context_length": 1024,
+    "batch_size": 8,
+    "flash_attention": false,
+    "tokens_per_sec": 52535.20350704204,
+    "batches_per_sec": 6.412988709355718
+  },
+  {
+    "model_size": "30M",
+    "context_length": 1024,
+    "batch_size": 8,
+    "flash_attention": true,
+    "tokens_per_sec": 84276.71367859987,
+    "batches_per_sec": 10.287684775219711
+  },
+  {
+    "model_size": "30M",
+    "context_length": 2048,
+    "batch_size": 8,
+    "flash_attention": false,
+    "tokens_per_sec": 37928.04904677179,
+    "batches_per_sec": 2.3149443998273798
+  },
+  {
+    "model_size": "30M",
+    "context_length": 2048,
+    "batch_size": 8,
+    "flash_attention": true,
+    "tokens_per_sec": 87050.00002343477,
+    "batches_per_sec": 5.313110352992845
+  }
+]

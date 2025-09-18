@@ -1,0 +1,74 @@
+[
+  {
+    "model_size": "1M",
+    "context_length": 256,
+    "batch_size": 16,
+    "flash_attention": false,
+    "loss": 5.780194779628299,
+    "perplexity": 323.822265625,
+    "trained_weights": true
+  },
+  {
+    "model_size": "1M",
+    "context_length": 256,
+    "batch_size": 16,
+    "flash_attention": true,
+    "loss": 5.7801897399783755,
+    "perplexity": 323.820556640625,
+    "trained_weights": true
+  },
+  {
+    "model_size": "10M",
+    "context_length": 256,
+    "batch_size": 16,
+    "flash_attention": false,
+    "loss": 4.336373186852648,
+    "perplexity": 76.42984771728516,
+    "trained_weights": true
+  },
+  {
+    "model_size": "10M",
+    "context_length": 256,
+    "batch_size": 16,
+    "flash_attention": true,
+    "loss": 4.336376222304112,
+    "perplexity": 76.43006896972656,
+    "trained_weights": true
+  },
+  {
+    "model_size": "20M",
+    "context_length": 256,
+    "batch_size": 16,
+    "flash_attention": false,
+    "loss": 3.9516776470322683,
+    "perplexity": 52.02256393432617,
+    "trained_weights": true
+  },
+  {
+    "model_size": "20M",
+    "context_length": 256,
+    "batch_size": 16,
+    "flash_attention": true,
+    "loss": 3.9516826987884204,
+    "perplexity": 52.0228385925293,
+    "trained_weights": true
+  },
+  {
+    "model_size": "30M",
+    "context_length": 256,
+    "batch_size": 16,
+    "flash_attention": false,
+    "loss": 3.695010190183017,
+    "perplexity": 40.2459831237793,
+    "trained_weights": true
+  },
+  {
+    "model_size": "30M",
+    "context_length": 256,
+    "batch_size": 16,
+    "flash_attention": true,
+    "loss": 3.695001947570959,
+    "perplexity": 40.24564743041992,
+    "trained_weights": true
+  }
+]

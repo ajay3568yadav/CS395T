@@ -1,0 +1,2 @@
+model_size,normal_loss,normal_perplexity,qat_loss,qat_perplexity,normal_available,qat_available,perplexity_difference,perplexity_percent_change
+30M,3.6972888684402108,40.337791442871094,3.814443469263115,45.35151672363281,True,True,5.013725280761719,12.429350000141854
